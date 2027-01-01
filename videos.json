@@ -607,6 +607,16 @@
     "效": 31.376
    }
   },
+  "172-hanja-join": {
+   "v": 1,
+   "file": "172-hanja-join.mp4",
+   "bytes": 3106945,
+   "chars": {
+    "合": 0,
+    "答": 13.386,
+    "給": 27.371
+   }
+  },
   "050-hanja-speech": {
    "v": 2,
    "file": "050-hanja-speech.mp4",
