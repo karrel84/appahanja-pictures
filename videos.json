@@ -257,6 +257,16 @@
     "消": 25.456
    }
   },
+  "150-hanja-white": {
+   "v": 1,
+   "file": "150-hanja-white.mp4",
+   "bytes": 3355308,
+   "chars": {
+    "白": 0,
+    "百": 13.196,
+    "習": 28.036
+   }
+  },
   "063-hanja-cart": {
    "v": 2,
    "file": "063-hanja-cart.mp4",
