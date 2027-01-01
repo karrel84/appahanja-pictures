@@ -461,6 +461,16 @@
     "畫": 30.45
    }
   },
+  "152-hanja-cross": {
+   "v": 1,
+   "file": "152-hanja-cross.mp4",
+   "bytes": 4033626,
+   "chars": {
+    "交": 0,
+    "校": 16.092,
+    "效": 31.376
+   }
+  },
   "050-hanja-speech": {
    "v": 2,
    "file": "050-hanja-speech.mp4",
