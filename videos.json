@@ -623,6 +623,16 @@
     "北": 34.111
    }
   },
+  "154-hanja-leather": {
+   "v": 1,
+   "file": "154-hanja-leather.mp4",
+   "bytes": 4130648,
+   "chars": {
+    "韋": 0,
+    "韓": 6.632,
+    "偉": 32.243
+   }
+  },
   "130-hanja-yawn": {
    "v": 2,
    "file": "130-hanja-yawn.mp4",
