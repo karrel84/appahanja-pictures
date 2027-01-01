@@ -319,6 +319,14 @@
     "九": 0
    }
   },
+  "160-hanja-west": {
+   "v": 1,
+   "file": "160-hanja-west.mp4",
+   "bytes": 2087450,
+   "chars": {
+    "西": 0
+   }
+  },
   "063-hanja-cart": {
    "v": 2,
    "file": "063-hanja-cart.mp4",
